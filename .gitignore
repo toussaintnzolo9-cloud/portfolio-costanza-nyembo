@@ -1,0 +1,11 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+*.swp
+*.swo
+*~
+
+# PDF (trop lourd pour Git, garder en local)
+Portfolio-Costanza-Nyembo-Joyce.pdf
